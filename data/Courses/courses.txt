@@ -1,0 +1,8 @@
+Charms,CHM101,3
+Potions,POT101,3
+Transfiguration,TRN101,3
+Defence Against the Dark Arts,DADA101,3
+Herbology,HER101,3
+Astronomy,AST101,3
+History of Magic,HOM101,3
+Care of Magical Creatures,CMC101,3

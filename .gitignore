@@ -1,0 +1,9 @@
+*.class
+*.psd
+/out/
+/build/
+/data/*.txt
+/data/photos/
+/data/**/*.tmp
+.vscode/
+.idea/
