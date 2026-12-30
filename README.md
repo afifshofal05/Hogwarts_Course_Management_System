@@ -73,7 +73,7 @@ javac Admin.java
 
 Press Enter.
 
-**Step 2:** Run the administrator application.
+**Step 2:** Run the application.
 
 ```bash
 java Admin
@@ -110,3 +110,11 @@ Press Enter and log in using the default administrator credentials.
 ## Data Storage
 
 The application uses local text files to manage student records, course information and enrollments. Personal student data, uploaded profile pictures and unnecessary development files are excluded from the GitHub repository using `.gitignore`.
+
+## Author
+
+**Afif Ahmad Shofal**
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for details.
