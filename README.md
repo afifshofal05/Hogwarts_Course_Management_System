@@ -118,3 +118,5 @@ The application uses local text files to manage student records, course informat
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
+
+Copyright © 2026 Afif Ahmad Shofal.
